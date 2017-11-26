@@ -1,6 +1,6 @@
 # ESLint Configuration
 
-ESLint will need a config. A useful version should have the following in it:
+ESLint is not enabled by default. To enable it, you will need to add a [config file][1] to your root folder. A useful version should have the following in it:
 
 ```javascript
 module.exports = {
@@ -33,3 +33,5 @@ eslint-import-resolver-webpack
 eslint-plugin-import
 eslint-plugin-react
 ```
+
+[1]: https://eslint.org/docs/user-guide/configuring
