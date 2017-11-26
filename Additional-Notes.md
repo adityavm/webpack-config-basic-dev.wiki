@@ -35,3 +35,12 @@ eslint-plugin-react
 ```
 
 [1]: https://eslint.org/docs/user-guide/configuring
+
+# Babel Configuration
+
+You will need at least the following to let `babel-loader` build React correctly:
+```javascript
+{
+  "presets": ["env", "react"]
+}
+```
