@@ -16,6 +16,7 @@ module.exports = {
     }
   },
   parserOptions: {
+    sourceType: "module",                           // allow 'import' & 'export'
     ecmaFeatures: {
       jsx: true
     }
