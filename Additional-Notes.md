@@ -44,3 +44,9 @@ You will need at least the following in your `.babelrc` to let `babel-loader` bu
   "presets": ["env", "react"]
 }
 ```
+The above needs the following dependencies:
+
+```shell
+babel-preset-env
+babel-preset-react
+```
