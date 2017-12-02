@@ -36,6 +36,18 @@ eslint-plugin-react
 
 [1]: https://eslint.org/docs/user-guide/configuring
 
+# Stylelint Configuration
+
+To enable Stylelint, you'll need to add a [config file][2].
+
+You will also need the following modules:
+
+```
+stylelint
+```
+
+[2]: https://stylelint.io/user-guide/configuration/
+
 # Babel Configuration
 
 You will need at least the following in your `.babelrc` to let `babel-loader` build React correctly:
