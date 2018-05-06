@@ -28,6 +28,7 @@ module.exports = {
 The above needs the following extra dependencies:
 
 ```shell
+eslint
 eslint-config-airbnb-base
 eslint-import-resolver-webpack
 eslint-plugin-import
